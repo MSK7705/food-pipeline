@@ -49,7 +49,7 @@ class FoodPipeline:
 
         if use_vlm:
             try:
-                self.refiner = VLMRefiner(backend="google", model="gemini-flash-latest", api_key=os.environ.get("GOOGLE_API_KEY"),)
+                self.refiner = VLMRefiner(backend="google", model="gemini-flash-lite-latest", api_key=os.environ.get("GOOGLE_API_KEY"),)
                 print("VLM refiner ready.")
             except Exception as e:
                 print(f"VLM not available: {e}. Running CV-only.")
